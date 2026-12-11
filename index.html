@@ -676,6 +676,24 @@ html{overflow-x:clip}
 #exit4-dialog a.exit4-pdf span{color:inherit}
 #exit4-dialog .exit4-resource-links a.exit4-pdf:hover{background:#e5f6ff}
 </style>
+<style id="planning-portfolio-css">
+.planning-section{background:#edf7ff;color:#142e46;padding-block:clamp(58px,7vw,102px)}
+.planning-head{margin-bottom:32px}.planning-head h2{font-size:clamp(33px,5vw,54px);line-height:1.2;letter-spacing:-.055em;margin:12px 0}
+.planning-head p,.planning-copy p{font-size:16px;line-height:1.7;color:#274764;margin:0}
+.planning-group+.planning-group{margin-top:36px}
+.planning-group h3{font-size:clamp(23px,3vw,30px);margin:0 0 16px;letter-spacing:-.035em;color:#163a60}
+.planning-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.planning-card{display:flex;flex-direction:column;overflow:hidden;min-width:0;background:#fff;border:1px solid #b7d2e9;border-radius:20px}
+.planning-card img{display:block;width:100%;aspect-ratio:16/9;height:auto;background:#e5f0fa;object-fit:contain;border-bottom:1px solid #c9deee}
+.planning-copy{display:flex;flex:1;flex-direction:column;padding:clamp(16px,2.5vw,24px)}
+.planning-type{font-size:14px;font-weight:800;color:#1c567f}.planning-copy h4{margin:7px 0 9px;font-size:clamp(21px,2.3vw,25px);letter-spacing:-.035em;line-height:1.3;color:#102f4c}
+.planning-copy p{margin-bottom:20px}
+.planning-actions{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:9px;color:#395875;font-size:14px}
+.planning-actions a{display:inline-flex;gap:10px;align-items:center;min-height:44px;padding:8px 13px;font-size:15px;font-weight:800;border:1px solid #174f82;border-radius:12px;background:#174f82;color:#fff}
+.planning-actions a:hover{background:#103b62}.planning-actions a:active{background:#082a49}.planning-actions a:focus-visible{outline:3px solid #1e71b5;outline-offset:4px}
+@media(max-width:1000px){.planning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.planning-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
@@ -687,13 +705,13 @@ html{overflow-x:clip}
 <span class="brand-wordmark">YEJONG<span class="brand-dot">.</span><small>GAME DESIGN PORTFOLIO</small></span>
 </a>
 <nav aria-label="주 메뉴" class="desktop-nav">
-<a href="#about">About</a><a href="#focus">Expertise</a><a href="#projects">Projects</a><a href="#process">Process</a>
+<a href="#about">About</a><a href="#focus">Expertise</a><a href="#projects">Projects</a><a href="#portfolio">포트폴리오</a><a href="#process">Process</a>
 </nav>
 <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
 <button aria-controls="mobile-menu" aria-expanded="false" aria-label="메뉴 열기" class="mobile-toggle" type="button"><span></span><span></span><span></span></button>
 </div>
 <nav aria-label="모바일 메뉴" class="mobile-menu" hidden="" id="mobile-menu">
-<a href="#about">About</a><a href="#focus">Expertise</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#focus">Expertise</a><a href="#projects">Projects</a><a href="#portfolio">포트폴리오</a><a href="#process">Process</a><a href="#contact">Contact</a>
 </nav>
 </header>
 <main id="main">
@@ -795,6 +813,52 @@ html{overflow-x:clip}
 </article>
 </div>
 
+</div>
+</section>
+<section aria-labelledby="portfolio-title" class="section planning-section" id="portfolio">
+<div class="container">
+<div class="planning-head"><span class="section-index">DESIGN PORTFOLIO</span><h2 id="portfolio-title">포트폴리오</h2>
+<p>상용 게임을 플레이하고 분석해 제안한 개인 기획입니다. 공식 콘텐츠가 아닙니다.</p></div>
+<div class="planning-group" aria-labelledby="planning-mongil">
+<h3 id="planning-mongil">몬길: 스타다이브</h3>
+<div class="planning-grid"><article class="planning-card" aria-labelledby="planning-rivet">
+<img src="assets/design-notes/rivet.svg" alt="리벳의 콘셉트와 개조 등불을 보여 주는 기획서 시안" width="820" height="462" loading="lazy" decoding="async">
+<div class="planning-copy">
+<div class="planning-type">캐릭터 기획</div>
+<h4 id="planning-rivet">번개 지원형 캐릭터 리벳</h4>
+<p>등불을 노려 적에게 걸고, 교대 후에도 팀원의 공격으로 전력을 채웁니다. 모은 전력을 팀 강화에 쓸지, 보스 무력화까지 기다려 결정타를 칠지 선택하도록 설계했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/rivet.pdf" aria-label="번개 지원형 캐릭터 리벳 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>32p</span></div>
+</div>
+</article><article class="planning-card" aria-labelledby="planning-monsterling-clash">
+<img src="assets/design-notes/monsterling-clash.svg" alt="몬스터링 대격돌 전투 화면 시안" width="820" height="462" loading="lazy" decoding="async">
+<div class="planning-copy">
+<div class="planning-type">전투 콘텐츠 기획</div>
+<h4 id="planning-monsterling-clash">몬스터링 대격돌</h4>
+<p>수집한 몬스터링을 소환하는 5분 PvE 기지 공방전입니다. 소환 재화와 강화 경험치를 나누고, 같은 경험치를 몬스터 승급과 포탑 강화 중 어디에 쓸지 고르게 했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/monsterling-clash.pdf" aria-label="몬스터링 대격돌 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>23p</span></div>
+</div>
+</article><article class="planning-card" aria-labelledby="planning-monster-habitat">
+<img src="assets/design-notes/monster-habitat.svg" alt="몬스터링 배치 슬롯과 지역별 서식지 시안" width="820" height="462" loading="lazy" decoding="async">
+<div class="planning-copy">
+<div class="planning-type">생활 콘텐츠 기획</div>
+<h4 id="planning-monster-habitat">몬스터 서식지 꾸미기</h4>
+<p>보유한 몬스터링을 작은 테마 공간으로 데려와 선호 환경을 맞춰 줍니다. 꾸미기와 돌보기를 성장 재료 수확에 연결하고, 갤러리와 컨테스트는 다른 서식지를 구경하고 공유하는 공간으로 설계했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/monster-habitat.pdf" aria-label="몬스터 서식지 꾸미기 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>20p</span></div>
+</div>
+</article></div>
+</div>
+<div class="planning-group" aria-labelledby="planning-dnf">
+<h3 id="planning-dnf">던파모바일</h3>
+<div class="planning-grid"><article class="planning-card" aria-labelledby="planning-arad-adventure-planner">
+<img src="assets/design-notes/arad-adventure-planner.svg" alt="아라드 모험 플래너 15분 추천 경로 화면 시안" width="820" height="462" loading="lazy" decoding="async">
+<div class="planning-copy">
+<div class="planning-type">콘텐츠 시스템 기획</div>
+<h4 id="planning-arad-adventure-planner">아라드 모험 플래너</h4>
+<p>신규·복귀 유저가 플레이 시간과 성장 목표를 고르면, 기존 성장 정보를 바탕으로 오늘 할 일을 추천합니다. 완료는 자동으로 확인하고, 시간이 줄면 남은 계획만 다시 짜도록 설계했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/arad-adventure-planner.pdf" aria-label="아라드 모험 플래너 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>10p</span></div>
+</div>
+</article></div>
+</div>
 </div>
 </section>
 <section aria-labelledby="process-title" class="section process-section" id="process">
