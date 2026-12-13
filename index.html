@@ -683,6 +683,8 @@ html{overflow-x:clip}
 .planning-group+.planning-group{margin-top:36px}
 .planning-group h3{font-size:clamp(23px,3vw,30px);margin:0 0 16px;letter-spacing:-.035em;color:#163a60}
 .planning-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(min-width:1101px){.planning-group[aria-labelledby="planning-mongil"] .planning-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:641px) and (max-width:1100px){.planning-group[aria-labelledby="planning-mongil"] .planning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .planning-card{display:flex;flex-direction:column;overflow:hidden;min-width:0;background:#fff;border:1px solid #b7d2e9;border-radius:20px}
 .planning-card img{display:block;width:100%;aspect-ratio:16/9;height:auto;background:#e5f0fa;object-fit:contain;border-bottom:1px solid #c9deee}
 .planning-copy{display:flex;flex:1;flex-direction:column;padding:clamp(16px,2.5vw,24px)}
@@ -844,6 +846,14 @@ html{overflow-x:clip}
 <h4 id="planning-monster-habitat">몬스터 서식지 꾸미기</h4>
 <p>보유한 몬스터링을 작은 테마 공간으로 데려와 선호 환경을 맞춰 줍니다. 꾸미기와 돌보기를 성장 재료 수확에 연결하고, 갤러리와 컨테스트는 다른 서식지를 구경하고 공유하는 공간으로 설계했습니다.</p>
 <div class="planning-actions"><a href="assets/design-notes/monster-habitat.pdf" aria-label="몬스터 서식지 꾸미기 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>20p</span></div>
+</div>
+</article><article class="planning-card" aria-labelledby="planning-mushking">
+<img src="assets/design-notes/mushking.webp" alt="불, 얼음, 번개 약점에 따라 갓 색이 달라지는 머쉬킹의 세 가지 모습" width="820" height="462" loading="lazy" decoding="async">
+<div class="planning-copy">
+<div class="planning-type">보스 전투 기획</div>
+<h4 id="planning-mushking">포자의 군주 머쉬킹</h4>
+<p>불·얼음·번개 약점이 전투 중 순서대로 바뀌는 창작 보스입니다. 갓 색으로 현재 약점을, 소환된 하위 몬스터의 색으로 다음 약점을 알려 줘 캐릭터를 언제 교대할지 판단하도록 설계했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/mushking.pdf" aria-label="포자의 군주 머쉬킹 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>20p</span></div>
 </div>
 </article></div>
 </div>
