@@ -690,9 +690,9 @@ html{overflow-x:clip}
 .planning-copy{display:flex;flex:1;flex-direction:column;padding:clamp(16px,2.5vw,24px)}
 .planning-type{font-size:14px;font-weight:800;color:#1c567f}.planning-copy h4{margin:7px 0 9px;font-size:clamp(21px,2.3vw,25px);letter-spacing:-.035em;line-height:1.3;color:#102f4c}
 .planning-copy p{margin-bottom:20px}
-.planning-actions{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:9px;color:#395875;font-size:14px}
-.planning-actions a{display:inline-flex;gap:10px;align-items:center;min-height:44px;padding:8px 13px;font-size:15px;font-weight:800;border:1px solid #174f82;border-radius:12px;background:#174f82;color:#fff}
-.planning-actions a:hover{background:#103b62}.planning-actions a:active{background:#082a49}.planning-actions a:focus-visible{outline:3px solid #1e71b5;outline-offset:4px}
+.planning-actions{margin-top:auto;display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:8px;color:#395875;font-size:14px}
+.planning-actions a{display:inline-flex;gap:5px;align-items:center;min-height:44px;padding:8px 9px;font-size:15px;white-space:nowrap;font-weight:800;border:1px solid #174f82;border-radius:12px;background:#174f82;color:#fff}
+.planning-actions > span:last-child{margin-left:auto;white-space:nowrap}.planning-actions a.play-link{background:#fff;color:#174f82;padding:8px 9px}.planning-actions a.play-link:hover{background:#e3f1ff;color:#103b62}.planning-actions a.play-link:active{background:#c9e1f8;color:#082a49}.planning-actions a:hover{background:#103b62}.planning-actions a:active{background:#082a49}.planning-actions a:focus-visible{outline:3px solid #1e71b5;outline-offset:4px}
 @media(max-width:1000px){.planning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.planning-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -823,21 +823,21 @@ html{overflow-x:clip}
 <p>서비스 중인 게임을 기반으로 작성한 기획 포트폴리오입니다.</p></div>
 <div class="planning-group" aria-labelledby="planning-mongil">
 <h3 id="planning-mongil">몬길: 스타다이브</h3>
-<div class="planning-grid"><article class="planning-card" aria-labelledby="planning-rivet">
-<img src="assets/design-notes/rivet.svg" alt="리벳의 콘셉트와 개조 등불을 보여 주는 기획서 시안" width="820" height="462" loading="lazy" decoding="async">
+<div class="planning-grid"><article class="planning-card" aria-labelledby="planning-raon">
+<img src="assets/design-notes/raon.webp" alt="라온의 불꽃 사자 곡예사 콘셉트" width="820" height="462" loading="lazy" decoding="async">
 <div class="planning-copy">
 <div class="planning-type">캐릭터 기획</div>
-<h4 id="planning-rivet">번개 지원형 캐릭터 리벳</h4>
-<p>등불을 노려 적에게 걸고, 교대 후에도 팀원의 공격으로 전력을 채웁니다. 모은 전력을 팀 강화에 쓸지, 보스 무력화까지 기다려 결정타를 칠지 선택하도록 설계했습니다.</p>
-<div class="planning-actions"><a href="assets/design-notes/rivet.pdf" aria-label="번개 지원형 캐릭터 리벳 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>32p</span></div>
+<h4 id="planning-raon">불 속성 난투형 캐릭터 라온</h4>
+<p>발톱 3연타로 화상과 사자의 낙인을 남기고, 불꽃 사자로 변신해 표적을 덮칩니다. 근접 난투의 타격감과 특수·궁극기의 연계 타이밍을 설계했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/raon.pdf?v=20261225-27p" aria-label="불 속성 난투형 캐릭터 라온 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><a class="play-link" href="raon/" aria-label="불 속성 난투형 캐릭터 라온 플레이 (새 탭)" target="_blank" rel="noopener noreferrer">플레이 <span aria-hidden="true">▷</span></a><span>27p</span></div>
 </div>
 </article><article class="planning-card" aria-labelledby="planning-monsterling-clash">
-<img src="assets/design-notes/monsterling-clash.svg" alt="몬스터링 대격돌 전투 화면 시안" width="820" height="462" loading="lazy" decoding="async">
+<img src="assets/design-notes/monsterling-clash.webp" alt="몬스터링 대격돌 전투 화면 시안" width="820" height="462" loading="lazy" decoding="async">
 <div class="planning-copy">
 <div class="planning-type">전투 콘텐츠 기획</div>
 <h4 id="planning-monsterling-clash">몬스터링 대격돌</h4>
-<p>수집한 몬스터링을 소환하는 5분 PvE 기지 공방전입니다. 소환 재화와 강화 경험치를 나누고, 같은 경험치를 몬스터 승급과 포탑 강화 중 어디에 쓸지 고르게 했습니다.</p>
-<div class="planning-actions"><a href="assets/design-notes/monsterling-clash.pdf" aria-label="몬스터링 대격돌 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>23p</span></div>
+<p>근·중·장거리 몬스터의 소환 순서와 기지·포탑 강화, 캐릭터 궁극기 타이밍으로 전세를 뒤집는 5분 PvE 공방전입니다. 3단계 난이도로 구성했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/monsterling-clash.pdf?v=20261225-21p" aria-label="몬스터링 대격돌 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><a class="play-link" href="monsterling/" aria-label="몬스터링 대격돌 플레이 (새 탭)" target="_blank" rel="noopener noreferrer">플레이 <span aria-hidden="true">▷</span></a><span>21p</span></div>
 </div>
 </article><article class="planning-card" aria-labelledby="planning-monster-habitat">
 <img src="assets/design-notes/monster-habitat.svg" alt="몬스터링 배치 슬롯과 지역별 서식지 시안" width="820" height="462" loading="lazy" decoding="async">
@@ -852,20 +852,8 @@ html{overflow-x:clip}
 <div class="planning-copy">
 <div class="planning-type">보스 전투 기획</div>
 <h4 id="planning-mushking">포자의 군주 머쉬킹</h4>
-<p>불·얼음·번개 약점이 전투 중 순서대로 바뀌는 창작 보스입니다. 갓 색으로 현재 약점을, 소환된 하위 몬스터의 색으로 다음 약점을 알려 줘 캐릭터를 언제 교대할지 판단하도록 설계했습니다.</p>
-<div class="planning-actions"><a href="assets/design-notes/mushking.pdf?v=20261218-21p" aria-label="포자의 군주 머쉬킹 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>21p</span></div>
-</div>
-</article></div>
-</div>
-<div class="planning-group" aria-labelledby="planning-dnf">
-<h3 id="planning-dnf">던파모바일</h3>
-<div class="planning-grid"><article class="planning-card" aria-labelledby="planning-arad-adventure-planner">
-<img src="assets/design-notes/arad-adventure-planner.svg" alt="아라드 모험 플래너 15분 추천 경로 화면 시안" width="820" height="462" loading="lazy" decoding="async">
-<div class="planning-copy">
-<div class="planning-type">콘텐츠 시스템 기획</div>
-<h4 id="planning-arad-adventure-planner">아라드 모험 플래너</h4>
-<p>신규·복귀 유저가 플레이 시간과 성장 목표를 고르면, 기존 성장 정보를 바탕으로 오늘 할 일을 추천합니다. 완료는 자동으로 확인하고, 시간이 줄면 남은 계획만 다시 짜도록 설계했습니다.</p>
-<div class="planning-actions"><a href="assets/design-notes/arad-adventure-planner.pdf" aria-label="아라드 모험 플래너 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><span>10p</span></div>
+<p>불·얼음·번개 약점을 순환하는 신규 토벌 보스입니다. 갓과 하위 몬스터 색으로 다음 약점을 예고하며, 교체 그로기와 피버 발동 시점을 판단하도록 설계했습니다.</p>
+<div class="planning-actions"><a href="assets/design-notes/mushking.pdf?v=20261225-25p" aria-label="포자의 군주 머쉬킹 기획서 PDF 보기 (새 탭)" target="_blank" rel="noopener noreferrer">기획서 PDF 보기 <span aria-hidden="true">↗</span></a><a class="play-link" href="mushking-play/" aria-label="포자의 군주 머쉬킹 플레이 (새 탭)" target="_blank" rel="noopener noreferrer">플레이 <span aria-hidden="true">▷</span></a><span>25p</span></div>
 </div>
 </article></div>
 </div>
